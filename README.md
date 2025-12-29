@@ -1,4 +1,4 @@
-# SchoolMate - School Management System
+# School Management System
 
 A desktop application for professors and school administrators to efficiently manage student information, grades, and attendance records.
 
